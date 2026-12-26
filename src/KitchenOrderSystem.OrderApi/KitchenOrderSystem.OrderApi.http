@@ -1,0 +1,11 @@
+@KitchenOrderSystem.OrderApi_HostAddress = http://localhost:5187
+
+GET {{KitchenOrderSystem.OrderApi_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{KitchenOrderSystem.OrderApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

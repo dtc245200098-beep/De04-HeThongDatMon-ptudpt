@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/KitchenOrderSystem.KitchenWorker/KitchenOrderSystem.KitchenWorker.csproj" />
+    <Project Path="src/KitchenOrderSystem.NotificationService/KitchenOrderSystem.NotificationService.csproj" />
+    <Project Path="src/KitchenOrderSystem.OrderApi/KitchenOrderSystem.OrderApi.csproj" />
+    <Project Path="src/KitchenOrderSystem.Shared/KitchenOrderSystem.Shared.csproj" />
+  </Folder>
+</Solution>

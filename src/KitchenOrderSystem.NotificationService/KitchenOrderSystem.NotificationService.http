@@ -1,0 +1,11 @@
+@KitchenOrderSystem.NotificationService_HostAddress = http://localhost:5137
+
+GET {{KitchenOrderSystem.NotificationService_HostAddress}}/openapi/v1.json
+Accept: application/json
+
+###
+
+GET {{KitchenOrderSystem.NotificationService_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
